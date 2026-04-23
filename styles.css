@@ -1,0 +1,242 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #172033;
+  background: #f4f7fc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f7fc;
+}
+
+.page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.header p {
+  margin: 8px 0 16px;
+  color: #516182;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tab {
+  border: 1px solid #cad5ed;
+  background: #fff;
+  color: #2d3f66;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tab.active {
+  background: #3659aa;
+  color: #fff;
+  border-color: #3659aa;
+}
+
+.hidden {
+  display: none;
+}
+
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(170px, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.kpi-card {
+  background: #fff;
+  border: 1px solid #d7deec;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(23, 33, 59, 0.05);
+}
+
+.kpi-card h3 {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: #4d5e80;
+  font-weight: 600;
+}
+
+.kpi-value {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #0f1a2f;
+}
+
+.chart-card {
+  background: #fff;
+  border: 1px solid #d7deec;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 10px rgba(22, 34, 60, 0.06);
+}
+
+.chart-head h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.chart-head p {
+  margin: 6px 0 10px;
+  color: #526384;
+  font-size: 0.92rem;
+}
+
+.sku-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-button {
+  border: 1px solid #cbd5eb;
+  background: #fff;
+  color: #2b3f67;
+  border-radius: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.month-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 10px;
+}
+
+.month-pill {
+  border: 1px solid #cbd5eb;
+  background: #fff;
+  color: #2b3f67;
+  border-radius: 999px;
+  padding: 6px 11px;
+  cursor: pointer;
+}
+
+.month-pill.active {
+  background: #e5edff;
+  border-color: #9db5ed;
+}
+
+.chart-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.legend {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  color: #4d5f82;
+}
+
+.legend-box {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.legend-box.forecast {
+  background: #8eb5ff;
+}
+
+.legend-box.actual {
+  background: #3659aa;
+}
+
+.legend-line {
+  width: 18px;
+  height: 2px;
+  background: #00a67f;
+  border-radius: 2px;
+}
+
+.axis {
+  stroke: #b4bfd7;
+  stroke-width: 1;
+}
+
+.grid {
+  stroke: #e4e9f4;
+  stroke-width: 1;
+}
+
+.axis-label {
+  fill: #5d6d8d;
+  font-size: 11px;
+}
+
+.forecast-bar {
+  fill: #8eb5ff;
+}
+
+.actual-bar {
+  fill: #3659aa;
+}
+
+.bar-click-target {
+  fill: transparent;
+  cursor: pointer;
+}
+
+.accuracy-line {
+  fill: none;
+  stroke: #00a67f;
+  stroke-width: 2.5;
+}
+
+.accuracy-point {
+  fill: #00a67f;
+}
+
+.point-label {
+  fill: #00785c;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 14px;
+  }
+
+  .sku-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .kpi-row {
+    grid-template-columns: 1fr;
+  }
+}
